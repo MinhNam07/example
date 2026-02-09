@@ -1,0 +1,8 @@
+2025-12-05 09:02:29,426 | INFO | ----- PIPELINE STARTED -----
+2025-12-05 09:02:29,429 | INFO | Data successfully loaded and sorted
+2025-12-05 09:02:29,430 | INFO | Text cleaned successfully
+2025-12-05 09:02:29,431 | INFO | VADER sentiment analysis complete
+2025-12-05 09:02:29,431 | INFO | Sentiment labels generated
+2025-12-05 09:02:29,432 | INFO | CSV file saved
+2025-12-05 09:02:29,619 | INFO | All visualisations saved successfully
+2025-12-05 09:02:29,619 | INFO | ----- PIPELINE FINISHED -----

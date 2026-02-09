@@ -1,0 +1,6 @@
+# Adjust and update as needed
+nltk
+pandas
+matplotlib
+seaborn
+
